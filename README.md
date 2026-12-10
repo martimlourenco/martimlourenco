@@ -1,6 +1,6 @@
 ![43 (71)](https://github.com/user-attachments/assets/847b9e16-a529-44bb-a9d9-f339196b5cae)
 <h1 align="center"> Martim Lourenço</h1>
-<h3 align="center">CS student from Portugal</h3>
+<h3 align="center">Software engineer from Portugal</h3>
 
 
 
